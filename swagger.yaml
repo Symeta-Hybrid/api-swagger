@@ -10,7 +10,7 @@ info:
     email: support@mailitwize.be
   version: 1.5.1
 servers:
-  - url: https://api-test.mailitwize.be/api/v1
+  - url: https://api-acc.mailitwize.be/api/v1
     description: ACCEPTANCE server, no printing
   - url: https://api.mailitwize.be/api/v1
     description: PRODUCTION server
